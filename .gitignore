@@ -1,0 +1,28 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
+# Local secrets and editor files
+*.pem
+*.key
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+
+# Local email integration tests may contain personal addresses or send real mail.
+backend/src/scripts/test-*.ts

@@ -1,0 +1,10 @@
+import { Router } from "express";
+import { requireAuth } from "../middleware/auth.middleware";
+import { connectSlack, slackCallback, slackStatus, disconnectSlack } from "../controllers/slack.controller";
+const router = Router();
+router.get("/callback", slackCallback);
+router.use(requireAuth);
+router.get("/connect", connectSlack);
+router.get("/status", slackStatus);
+router.post("/disconnect", disconnectSlack);
+export default router;
